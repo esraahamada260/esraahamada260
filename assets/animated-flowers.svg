@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000"
+     height="170"
+     viewBox="0 0 1000 170">
+
+  <defs>
+    <linearGradient id="petals" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5DDE3"/>
+      <stop offset="100%" stop-color="#D8A7B1"/>
+    </linearGradient>
+
+    <linearGradient id="stems" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A87586"/>
+      <stop offset="100%" stop-color="#D8A7B1"/>
+    </linearGradient>
+
+    <g id="flower">
+      <path d="M0 10 Q-5 45 0 75"
+            fill="none" stroke="url(#stems)"
+            stroke-width="2.5" stroke-linecap="round"/>
+
+      <path d="M0 48 Q-22 30 -28 45 Q-15 58 0 48"
+            fill="#D8A7B1" opacity=".8"/>
+
+      <path d="M0 10
+               C-22 -8 -30 8 -15 18
+               C-35 28 -18 42 -3 27
+               C8 48 24 34 13 19
+               C36 10 20 -9 5 3
+               C2 -18 -17 -13 -10 4 Z"
+            fill="url(#petals)"/>
+
+      <circle cx="0" cy="12" r="7" fill="#EBC4CE"/>
+      <circle cx="0" cy="12" r="3" fill="#A87586"/>
+    </g>
+  </defs>
+
+  <!-- Main flowers -->
+  <g transform="translate(100 45)">
+    <use xlink:href="#flower"/>
+    <animateTransform attributeName="transform"
+      type="rotate" values="-5;5;-5"
+      dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(300 65) scale(.8)">
+    <use xlink:href="#flower"/>
+    <animateTransform attributeName="transform"
+      type="rotate" values="4;-4;4"
+      dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(500 35) scale(1.15)">
+    <use xlink:href="#flower"/>
+    <animateTransform attributeName="transform"
+      type="rotate" values="-4;4;-4"
+      dur="4.5s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(700 65) scale(.85)">
+    <use xlink:href="#flower"/>
+    <animateTransform attributeName="transform"
+      type="rotate" values="5;-5;5"
+      dur="5.5s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(900 45)">
+    <use xlink:href="#flower"/>
+    <animateTransform attributeName="transform"
+      type="rotate" values="-5;5;-5"
+      dur="4.2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Floating petals -->
+  <g fill="#D8A7B1" opacity=".8">
+    <ellipse cx="220" cy="35" rx="5" ry="9">
+      <animate attributeName="cy"
+        values="35;95;35" dur="6s"
+        repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values=".2;1;.2" dur="6s"
+        repeatCount="indefinite"/>
+    </ellipse>
+
+    <ellipse cx="420" cy="20" rx="4" ry="8">
+      <animate attributeName="cy"
+        values="20;85;20" dur="7s"
+        repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values=".2;.9;.2" dur="7s"
+        repeatCount="indefinite"/>
+    </ellipse>
+
+    <ellipse cx="650" cy="30" rx="5" ry="9">
+      <animate attributeName="cy"
+        values="30;100;30" dur="6.5s"
+        repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values=".2;1;.2" dur="6.5s"
+        repeatCount="indefinite"/>
+    </ellipse>
+
+    <ellipse cx="820" cy="15" rx="4" ry="8">
+      <animate attributeName="cy"
+        values="15;90;15" dur="7.5s"
+        repeatCount="indefinite"/>
+      <animate attributeName="opacity"
+        values=".2;.9;.2" dur="7.5s"
+        repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+</svg>

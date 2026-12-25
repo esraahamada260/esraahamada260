@@ -1,217 +1,554 @@
-<!--
-  Esraa Hamada | GitHub Profile README
-  Palette inspired by my portfolio: warm cream, blush, rose and navy.
--->
+<!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8E8E8,45:F4C7D0,100:25264B&height=210&section=header&text=Esraa%20Hamada&fontSize=52&fontColor=25264B&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer%20%7C%20Angular%20Developer&descAlignY=59&descSize=16&animation=fadeIn" width="100%" alt="Esraa Hamada profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8A7B1,50:EBC4CE,100:F5DDE3&height=220&section=header&text=Esraa%20Hamada&fontSize=55&fontColor=493541&fontAlignY=38&desc=Developer%20%7C%20Designer%20%7C%20Creative%20Thinker&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=22&duration=3000&pause=900&color=D47791&center=true&vCenter=true&width=650&lines=Building+clean+and+scalable+web+applications;Turning+ideas+into+beautiful+digital+experiences;Angular+%7C+ASP.NET+Core+%7C+SQL+Server;Always+learning%2C+building+and+growing" alt="Animated typing introduction"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=22&duration=3000&pause=1000&color=A87586&center=true&vCenter=true&width=650&lines=Junior+Full-Stack+.NET+Developer+%F0%9F%92%BB;Angular+%26+ASP.NET+Core+Developer;Turning+Ideas+Into+Digital+Experiences+%E2%9C%A8;Coding+With+Creativity+%F0%9F%8E%A8" alt="Typing SVG" />
 
 <br/>
 
 <a href="https://github.com/esraahamada260">
-  <img src="https://komarev.com/ghpvc/?username=esraahamada260&style=for-the-badge&color=d47791&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://github.com/esraahamada260?tab=followers">
-  <img src="https://img.shields.io/github/followers/esraahamada260?style=for-the-badge&color=25264B&labelColor=F4C7D0&label=FOLLOWERS" alt="GitHub followers"/>
+<a href="https://www.linkedin.com/in/esraa-hamada-b0b271163/">
+<img src="https://img.shields.io/badge/LinkedIn-D8A7B1?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://esraahamada260.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-A87586?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:esraahamada260@gmail.com">
+<img src="https://img.shields.io/badge/Email-F5DDE3?style=for-the-badge&logo=gmail&logoColor=493541"/>
 </a>
 
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/fluency/28/sparkling.png" width="24" alt="sparkle"/> About Me
+<!-- ===================== ABOUT ME ===================== -->
 
-Hi! I'm **Esraa**, a Computer Science graduate and **Junior Full Stack .NET Developer** based in Egypt.
+## 🌷 About Me
 
-I enjoy building responsive, user-friendly web applications and transforming ideas into practical digital products. I work across frontend and backend development, with a special interest in Angular, ASP.NET Core, and clean software architecture.
+Hello! I'm **Esraa Hamada**, a Junior Full-Stack .NET Developer and ITI graduate from Egypt.
 
-- <img src="https://img.icons8.com/fluency/20/graduation-cap.png" width="18" alt="education"/> Computer & Information Sciences graduate — Suez Canal University.
-- <img src="https://img.icons8.com/fluency/20/code.png" width="18" alt="code"/> Focused on **Angular, TypeScript, C#, and ASP.NET Core Web API**.
-- <img src="https://img.icons8.com/fluency/20/layers.png" width="18" alt="architecture"/> Interested in **Clean Architecture, CQRS, RESTful APIs, and database design**.
-- <img src="https://img.icons8.com/fluency/20/paint-palette.png" width="18" alt="design"/> I love combining thoughtful development with clean, beautiful UI.
-- <img src="https://img.icons8.com/fluency/20/rocket.png" width="18" alt="growth"/> Always learning, experimenting, and building.
+I enjoy building modern, responsive, and user-friendly web applications, combining technical development with creativity and visual design.
+
+My main focus is developing backend solutions using **C#, ASP.NET Core, and SQL Server**, while building interactive frontend experiences using **Angular and TypeScript**.
+
+I also have a passion for UI Design, Visual Design, and Brand Identity, which helps me approach development from both technical and creative perspectives.
+
+- 🎓 Bachelor's Degree in Information Systems — Suez Canal University.
+- 💻 Full-Stack .NET Development with Angular & GenAI — ITI.
+- 🌸 Interested in Full-Stack Development and Software Engineering.
+- 🎨 Passionate about UI Design and Visual Creativity.
+- 🚀 Always learning, building, and improving.
+- 🌍 Based in Al Sharqia, Egypt.
+
+<br/>
+
+<div align="center">
+
+*"Great applications are built with logic, creativity, and attention to detail."*
+
+</div>
 
 ---
 
-## <img src="https://img.icons8.com/fluency/28/technical-support.png" width="24" alt="tools"/> Tech Stack
+## 💼 What I Do
 
-### Frontend Development
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap,tailwind,sass&theme=light" alt="Frontend technologies"/>
-</p>
+### 💻 Backend Development
+
+- Building RESTful APIs.
+- ASP.NET Core Web API.
+- Entity Framework Core.
+- SQL Server Database Design.
+- Clean Architecture.
+- CQRS & MediatR.
+- Authentication & Authorization.
+- API Validation & Error Handling.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 Frontend Development
+
+- Angular Applications.
+- TypeScript & JavaScript.
+- Responsive Web Design.
+- Component-Based Architecture.
+- RxJS & Angular Signals.
+- Tailwind CSS & Bootstrap.
+- Firebase Integration.
+- Interactive User Interfaces.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ✨ AI & Other Technologies
+
+- Python.
+- Natural Language Processing.
+- GenAI Fundamentals.
+- Git & GitHub.
+- Cloudinary.
+- MongoDB.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎀 Creative & Design Skills
+
+- UI Design.
+- Visual Design.
+- Brand Identity.
+- Creative Direction.
+- Figma.
+- Color & Typography Selection.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## 🛠️ Tech Stack & Tools
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express&theme=light" alt="Backend technologies"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
 </p>
 
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlserver,mongodb,firebase&theme=light" alt="Database technologies"/>
+<p align="left">
+<img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entity%20Framework%20Core-68217A?style=flat-square"/>
+<img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20APIs-CC6699?style=flat-square"/>
+<img src="https://img.shields.io/badge/CQRS-A87586?style=flat-square"/>
+<img src="https://img.shields.io/badge/MediatR-8F6680?style=flat-square"/>
 </p>
 
-### Tools & Platforms
+### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,visualstudio,vscode,figma&theme=light" alt="Development tools"/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap,tailwind" />
 </p>
 
-### Concepts & Practices
+<p align="left">
+<img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white"/>
+<img src="https://img.shields.io/badge/Angular%20Signals-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/Responsive%20Design-A87586?style=flat-square"/>
+<img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=flat-square"/>
+</p>
 
-<p>
-  <img src="https://img.shields.io/badge/RESTful%20APIs-D47791?style=flat-square" alt="RESTful APIs"/>
-  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-25264B?style=flat-square" alt="Entity Framework Core"/>
-  <img src="https://img.shields.io/badge/LINQ-D47791?style=flat-square" alt="LINQ"/>
-  <img src="https://img.shields.io/badge/Clean%20Architecture-25264B?style=flat-square" alt="Clean Architecture"/>
-  <img src="https://img.shields.io/badge/CQRS-D47791?style=flat-square" alt="CQRS"/>
-  <img src="https://img.shields.io/badge/JWT%20Authentication-25264B?style=flat-square" alt="JWT Authentication"/>
-  <img src="https://img.shields.io/badge/Responsive%20Design-D47791?style=flat-square" alt="Responsive Design"/>
+### Databases & Cloud Services
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mssql,mongodb,firebase" />
+</p>
+
+<p align="left">
+<img src="https://img.shields.io/badge/Cloud%20Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Firebase%20Authentication-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white"/>
+</p>
+
+### Programming & Development Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,postman,figma" />
+</p>
+
+### Architecture & Concepts
+
+<p align="left">
+<img src="https://img.shields.io/badge/Clean%20Architecture-A87586?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/N--Tier%20Architecture-D8A7B1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CQRS-EBC4CE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Repository%20Pattern-A87586?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Dependency%20Injection-D8A7B1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/JWT%20Authentication-EBC4CE?style=for-the-badge"/>
 </p>
 
 ---
 
-## <img src="https://img.icons8.com/fluency/28/star.png" width="24" alt="star"/> Featured Projects
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
-A selection of projects that reflect my experience across frontend, backend, and full-stack development.
+## 🌸 Featured Projects
+
+A collection of projects that represent my journey in software development, backend engineering, frontend development, and creative design.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌷 BUNORA</h3>
-      <p>A restaurant menu web application built with Angular and Firebase, featuring authentication and cloud data management.</p>
-      <p><strong>Tech:</strong> Angular · TypeScript · Firebase · Firestore</p>
-      <a href="https://github.com/esraahamada260/BUNORA">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="BUNORA repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💗 LocalFindr</h3>
-      <p>A REST API that helps users discover nearby places such as cafés, restaurants, and pharmacies, with a focus on Ismailia.</p>
-      <p><strong>Tech:</strong> Node.js · Express · REST API</p>
-      <a href="https://github.com/esraahamada260/localfindr">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="LocalFindr repository"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✨ Products API — Clean Architecture & CQRS</h3>
-      <p>A products management API demonstrating layered architecture, CQRS, CRUD operations, JWT authentication, and search and filtering.</p>
-      <p><strong>Tech:</strong> ASP.NET Core · C# · EF Core · SQL Server</p>
-      <a href="https://github.com/esraahamada260/ProductsApi-CleanArchitecture-CQRS">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="Products API repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🪻 Eduvance — Online Examination System</h3>
-      <p>An interactive online examination frontend with account access and browser-based exams.</p>
-      <p><strong>Tech:</strong> HTML · CSS · JavaScript</p>
-      <a href="https://github.com/esraahamada260/Examination-System">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="Eduvance repository"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌸 Employee Management API</h3>
-      <p>A RESTful API for employee management, built with modern ASP.NET Core practices and Entity Framework Core.</p>
-      <p><strong>Tech:</strong> .NET · ASP.NET Core · EF Core · SQL Server</p>
-      <a href="https://github.com/esraahamada260/EmployeeManagementAPI">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="Employee Management API repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🩷 Products API — Versioning</h3>
-      <p>A practical demonstration of API versioning to evolve endpoints while maintaining backward compatibility.</p>
-      <p><strong>Tech:</strong> ASP.NET Core · .NET · Web API</p>
-      <a href="https://github.com/esraahamada260/ProductsApi-Versioning">
-        <img src="https://img.shields.io/badge/View%20Repository-25264B?style=for-the-badge&logo=github&logoColor=white" alt="Products API Versioning repository"/>
-      </a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🍽️ BUNORA</h3>
+
+<div align="center">
+
+**Restaurant Website & Admin Dashboard**
+
+<a href="https://github.com/esraahamada260/BUNORA">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+An independently developed and deployed responsive restaurant website with a digital menu and a complete admin dashboard.
+
+**Highlights:**
+- Interactive digital menu.
+- Product categories and offers.
+- Customer reviews.
+- Admin dashboard.
+- Product and category management.
+- Homepage content management.
+- Firebase Authentication.
+- Cloud Firestore.
+- Cloudinary image uploads.
+
+**Tech Stack:**
+
+`Angular 22` `TypeScript` `Tailwind CSS` `Firebase` `Cloudinary`
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛍️ VELORA</h3>
+
+<div align="center">
+
+**Creative Skincare & Self-Care Brand**
+
+<a href="https://github.com/esraahamada260/VELORA">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://esraahamada260.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-EBC4CE?style=for-the-badge&logo=googlechrome&logoColor=493541"/>
+</a>
+
+</div>
+
+A creative project combining a complete visual identity with an interactive Angular landing page.
+
+**Highlights:**
+- Logo and brand identity.
+- Skincare packaging and labels.
+- Product mockups.
+- Candle packaging.
+- Stickers and printed materials.
+- Business cards and thank-you cards.
+- Social media designs.
+- Interactive product landing page.
+
+**Tech Stack:**
+
+`Angular 22` `TypeScript` `Tailwind CSS` `GSAP` `Three.js` `Figma`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🛒 E-Commerce API</h3>
+
+**E-Commerce Backend System**
+
+A RESTful backend application designed to handle essential e-commerce operations.
+
+**Highlights:**
+- JWT Authentication.
+- Policy-Based Authorization.
+- Product filtering and pagination.
+- Shopping cart management.
+- Order processing.
+- Repository Pattern.
+- Unit of Work.
+- DTOs and FluentValidation.
+- Clean Architecture.
+
+**Tech Stack:**
+
+`C#` `ASP.NET Core` `EF Core` `SQL Server` `JWT`
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📍 LocalFindr</h3>
+
+**Nearby Places Discovery API**
+
+A backend application that helps users discover nearby places such as cafés, restaurants, pharmacies, and other services, with a focus on Ismailia, Egypt.
+
+**Highlights:**
+- RESTful API development.
+- Nearby places discovery.
+- Location-oriented application.
+- Backend data management.
+
+**Tech Stack:**
+
+`Node.js` `Express.js` `JavaScript` `REST API`
+
+<a href="https://github.com/esraahamada260/localfindr">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📝 Eduvance</h3>
+
+**Online Examination System**
+
+An interactive browser-based examination system developed as part of my ITI frontend learning journey.
+
+**Highlights:**
+- Interactive examination interface.
+- Browser-based functionality.
+- Frontend development.
+- Dynamic user interactions.
+
+**Tech Stack:**
+
+`HTML5` `CSS3` `JavaScript`
+
+<a href="https://github.com/esraahamada260/Examination-System">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">👥 Employee Management API</h3>
+
+**Employee Management REST API**
+
+A backend application for employee management and database operations.
+
+**Highlights:**
+- RESTful API endpoints.
+- CRUD operations.
+- Entity Framework Core.
+- Asynchronous programming.
+- SQL Server integration.
+
+**Tech Stack:**
+
+`C#` `.NET 10` `ASP.NET Core` `EF Core` `SQL Server`
+
+<a href="https://github.com/esraahamada260/EmployeeManagementAPI">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🏗️ Products API — Clean Architecture & CQRS</h3>
+
+A backend project demonstrating scalable application architecture and separation of concerns.
+
+**Highlights:**
+- Clean Architecture.
+- CQRS with MediatR.
+- CRUD operations.
+- JWT Authentication.
+- Product search and filtering.
+- FluentValidation.
+
+**Tech Stack:**
+
+`ASP.NET Core` `C#` `EF Core` `SQL Server` `MediatR`
+
+<a href="https://github.com/esraahamada260/ProductsApi-CleanArchitecture-CQRS">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🔄 Products API — Versioning</h3>
+
+A Web API demonstrating API versioning and backward compatibility.
+
+**Highlights:**
+- API Versioning.
+- Multiple API versions.
+- DTOs.
+- RESTful API development.
+- Scalar API documentation.
+
+**Tech Stack:**
+
+`ASP.NET Core` `.NET 10` `C#` `API Versioning`
+
+<a href="https://github.com/esraahamada260/ProductsApi-Versioning">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🔍 Products API — Logger</h3>
+
+A backend learning project focused on product API development and logging concepts.
+
+**Tech Stack:**
+
+`C#` `ASP.NET Core` `Web API`
+
+<a href="https://github.com/esraahamada260/ProductsApi-Logger">
+<img src="https://img.shields.io/badge/View%20Repository-A87586?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ Safe Haven</h3>
+
+**Graduation Project — Team Leader**
+
+A platform designed to support orphanages through donations and sponsorship.
+
+**My Contributions:**
+- Led the development team.
+- Contributed to Python-based NLP smart search.
+- Developed search functionality to match user queries with children's profiles stored in MongoDB.
+
+**Tech Stack:**
+
+`Python` `NLP` `MongoDB` `Flutter` `Node.js`
+
+🏆 Graduation Project Grade: Excellent.
+
+</td>
+</tr>
+
 </table>
 
-<p align="center">
-  <a href="https://github.com/esraahamada260?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-D47791?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
-  </a>
-</p>
+---
+
+## 🎓 Education & Training
+
+### 🎓 Bachelor's Degree in Information Systems
+
+**Faculty of Computers and Information — Suez Canal University**
+
+Graduated: July 2025.
+
+### 💻 Information Technology Institute (ITI)
+
+**Full-Stack .NET Development with Angular & GenAI**
+
+January 2026 – July 2026.
+
+Training included:
+
+- C# and ASP.NET Core.
+- Entity Framework Core.
+- SQL Server.
+- Angular and TypeScript.
+- RESTful API Development.
+- Frontend and Backend Integration.
+- Generative AI Fundamentals.
 
 ---
 
-## <img src="https://img.icons8.com/fluency/28/combo-chart.png" width="24" alt="chart"/> GitHub Analytics
+## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=esraahamada260&show_icons=true&hide_border=true&bg_color=FFF7F5&title_color=25264B&text_color=55536A&icon_color=D47791&ring_color=D47791" alt="Esraa's GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esraahamada260&layout=compact&hide_border=true&bg_color=FFF7F5&title_color=25264B&text_color=55536A" alt="Most used programming languages"/>
-</div>
 
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=esraahamada260&hide_border=true&background=FFF7F5&ring=D47791&fire=E89AAE&currStreakLabel=25264B&sideLabels=55536A&currStreakNum=25264B&sideNums=25264B&dates=777386" alt="GitHub contribution streak"/>
-</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=esraahamada260&show_icons=true&theme=rose&hide_border=true&title_color=A87586&icon_color=D8A7B1&text_color=493541&bg_color=FFF8F5" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esraahamada260&layout=compact&theme=rose&hide_border=true&title_color=A87586&text_color=493541&bg_color=FFF8F5" />
 
-## <img src="https://img.icons8.com/fluency/28/activity-history.png" width="24" alt="activity"/> Contribution Activity
+<br/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=esraahamada260&bg_color=fff7f5&color=55536a&line=d47791&point=25264b&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-</div>
+<img width="65%" src="https://streak-stats.demolab.com?user=esraahamada260&theme=rose&hide_border=true&background=FFF8F5&ring=D8A7B1&fire=A87586&currStreakLabel=A87586&sideLabels=493541&dates=A87586" />
 
-<!-- The snake animation will appear here after the GitHub Actions workflow is added. -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/esraahamada260/esraahamada260/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/fluency/28/handshake.png" width="24" alt="handshake"/> Let's Connect
+## 🌱 Currently Growing
 
-I'm always happy to connect, exchange ideas, and explore opportunities to build meaningful products.
+I'm continuously improving my skills in:
 
-<p align="center">
-  <a href="mailto:esraahamada260@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D47791?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://wa.me/201023633165">
-    <img src="https://img.shields.io/badge/WhatsApp-25264B?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-  </a>
-  <a href="https://www.linkedin.com/in/esraa-hamada-b0b271163/">
-    <img src="https://img.shields.io/badge/LinkedIn-25264B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/__esraa__vr/">
-    <img src="https://img.shields.io/badge/Instagram-D47791?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.facebook.com/share/1LHrD73tA9/">
-    <img src="https://img.shields.io/badge/Facebook-25264B?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://esraahamada260.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-D47791?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
+- Advanced Angular Development.
+- ASP.NET Core Web API.
+- Software Architecture & Design Patterns.
+- Backend Security.
+- AI-Powered Applications.
+- UI/UX Design.
+- Professional English Communication.
 
-<p align="center">
-  <img src="https://img.icons8.com/fluency/18/marker.png" width="16" alt="location"/> Faqous, Al Sharqia, Egypt
-  &nbsp; · &nbsp;
-  <img src="https://img.icons8.com/fluency/18/mail.png" width="16" alt="email"/> esraahamada260@gmail.com
-</p>
+My goal is to become a skilled Full-Stack Developer who builds reliable, scalable, and beautiful digital products.
 
 ---
 
+## 🌍 Languages
+
+- 🇪🇬 Arabic — Native.
+- 🇬🇧 English — Intermediate (B1).
+
+---
+
+## 💌 Let's Connect!
+
+I'm always happy to connect with developers, designers, recruiters, and people who enjoy building creative digital experiences.
+
+Whether it's a collaboration, an interesting opportunity, or simply sharing ideas, feel free to reach out!
+
 <div align="center">
 
-### <img src="https://img.icons8.com/fluency/24/heart-with-pulse.png" width="20" alt="heart"/> Thanks for visiting my profile!
+<a href="mailto:esraahamada260@gmail.com">
+<img src="https://img.shields.io/badge/Email-D8A7B1?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<em>“Great things are built one commit at a time.”</em>
+<a href="https://www.linkedin.com/in/esraa-hamada-b0b271163/">
+<img src="https://img.shields.io/badge/LinkedIn-A87586?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:25264B,100:F4C7D0&height=100&section=footer" width="100%" alt="Decorative footer"/>
+<a href="https://github.com/esraahamada260">
+<img src="https://img.shields.io/badge/GitHub-493541?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://esraahamada260.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-EBC4CE?style=for-the-badge&logo=googlechrome&logoColor=493541"/>
+</a>
+
+<a href="https://wa.me/201023633165">
+<img src="https://img.shields.io/badge/WhatsApp-D8A7B1?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/__esraa__vr/">
+<img src="https://img.shields.io/badge/Instagram-EBC4CE?style=for-the-badge&logo=instagram&logoColor=493541"/>
+</a>
+
+<br/><br/>
+
+### Thank you for visiting my profile! 🌷
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5DDE3,50:EBC4CE,100:D8A7B1&height=120&section=footer" width="100%"/>
 
 </div>

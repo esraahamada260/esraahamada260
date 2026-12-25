@@ -15,7 +15,7 @@
 <a href="https://github.com/esraahamada260">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/esraa-hamada-b0b271163/">
+<a href="https://www.linkedin.com/in/esraa-hamada-3494b6245/">
 <img src="https://img.shields.io/badge/LinkedIn-D8A7B1?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://esraahamada260.github.io/portfolio/">
@@ -471,7 +471,7 @@ Whether it's a collaboration, an interesting opportunity, or simply sharing idea
 <img src="https://img.shields.io/badge/Email-D8A7B1?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/esraa-hamada-b0b271163/">
+<a href="https://www.linkedin.com/in/esraa-hamada-3494b6245/">
 <img src="https://img.shields.io/badge/LinkedIn-A87586?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
